@@ -7,7 +7,6 @@ Counterfactual Intervention Feature Transfer for Visible-Infrared Person Re-iden
 [![Venue](https://img.shields.io/badge/ECCV-2022-7a1fa2?style=flat-square)](https://arxiv.org/abs/2208.00967)
 [![Paper](https://img.shields.io/badge/Paper-arXiv-b31b1b?style=flat-square)](https://arxiv.org/abs/2208.00967)
 [![Zhihu](https://img.shields.io/badge/Zhihu-Post-0084ff?style=flat-square)](https://zhuanlan.zhihu.com/p/552705108)
-[![XHS](https://img.shields.io/badge/XHS-Share-ff2442?style=flat-square)](http://xhslink.com/o/9Q48HKNssj6)
 
 </div>
 
@@ -27,7 +26,6 @@ CIFT 面向可见光-红外行人重识别，使用反事实干预来增强跨�
 | Type | Link |
 | --- | --- |
 | 📘 Zhihu | [知乎介绍](https://zhuanlan.zhihu.com/p/552705108) |
-| 📕 Social | [小红书介绍](http://xhslink.com/o/9Q48HKNssj6) |
 | 📄 Paper | [Counterfactual Intervention Feature Transfer for Visible-Infrared Person Re-identification](https://arxiv.org/abs/2208.00967) |
 
 ## 📚 Citation

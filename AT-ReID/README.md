@@ -10,7 +10,6 @@ Towards Anytime Retrieval: A Benchmark for Anytime Person Re-Identification
 [![Task](https://img.shields.io/badge/Task-Zhihu-0084ff?style=flat-square)](https://zhuanlan.zhihu.com/p/1944895842541605129)
 [![Dataset](https://img.shields.io/badge/Dataset-Zhihu-0084ff?style=flat-square)](https://zhuanlan.zhihu.com/p/1946682409371304382)
 [![Method](https://img.shields.io/badge/Method-Zhihu-0084ff?style=flat-square)](https://zhuanlan.zhihu.com/p/1947080865181078424)
-[![XHS](https://img.shields.io/badge/XHS-Share-ff2442?style=flat-square)](http://xhslink.com/o/8czcPQfNziK)
 
 </div>
 
@@ -33,7 +32,6 @@ AT-ReID 面向任意时间的人体检索任务，覆盖白天/夜晚、短期/�
 | 🗂 Dataset | [数据集介绍](https://zhuanlan.zhihu.com/p/1946682409371304382) |
 | 🧠 Method | [方法介绍](https://zhuanlan.zhihu.com/p/1947080865181078424) |
 | 💻 Repo | [kw66/AT-ReID](https://github.com/kw66/AT-ReID) |
-| 📕 Social | [小红书介绍](http://xhslink.com/o/8czcPQfNziK) |
 | 📄 Paper | [Towards Anytime Retrieval: A Benchmark for Anytime Person Re-Identification](https://arxiv.org/abs/2509.16635) |
 
 ## 📚 Citation

@@ -5,7 +5,6 @@
 科研绘图常用色阶与 PPT 配色模板
 
 [![Asset](https://img.shields.io/badge/Asset-PPTX-d24726?style=flat-square)](./配色.pptx)
-[![XHS](https://img.shields.io/badge/XHS-Share-ff2442?style=flat-square)](http://xhslink.com/o/2vuGC6sZEP5)
 
 </div>
 
@@ -25,4 +24,3 @@
 | Type | Link |
 | --- | --- |
 | 🎞 Slides | [配色.pptx](./配色.pptx) |
-| 📕 Social | [小红书介绍](http://xhslink.com/o/2vuGC6sZEP5) |

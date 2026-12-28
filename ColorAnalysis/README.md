@@ -5,7 +5,6 @@
 科研绘图配色避坑与视觉舒适度分析
 
 [![Asset](https://img.shields.io/badge/Asset-PPTX-d24726?style=flat-square)](./配色分析.pptx)
-[![XHS](https://img.shields.io/badge/XHS-Share-ff2442?style=flat-square)](http://xhslink.com/o/9frz2vr2R8o)
 
 </div>
 
@@ -25,4 +24,3 @@
 | Type | Link |
 | --- | --- |
 | 🎞 Slides | [配色分析.pptx](./配色分析.pptx) |
-| 📕 Social | [小红书介绍](http://xhslink.com/o/9frz2vr2R8o) |

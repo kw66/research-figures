@@ -6,7 +6,6 @@ Cloth-aware Center Cluster Loss for Cloth-Changing Person Re-identification
 
 [![Venue](https://img.shields.io/badge/PRCV-2022-7a1fa2?style=flat-square)](https://link.springer.com/chapter/10.1007/978-3-031-18907-4_41)
 [![Paper](https://img.shields.io/badge/Paper-Springer-0a7ea4?style=flat-square)](https://link.springer.com/chapter/10.1007/978-3-031-18907-4_41)
-[![XHS](https://img.shields.io/badge/XHS-Share-ff2442?style=flat-square)](http://xhslink.com/o/2IpZCVmnoM6)
 
 </div>
 
@@ -25,7 +24,6 @@ CACC 面向换衣行人重识别任务，设计了 cloth-aware 的度量学习�
 
 | Type | Link |
 | --- | --- |
-| 📕 Social | [小红书介绍](http://xhslink.com/o/2IpZCVmnoM6) |
 | 📄 Paper | [Cloth-aware center cluster loss for cloth-changing person re-identification](https://link.springer.com/chapter/10.1007/978-3-031-18907-4_41) |
 
 ## 📚 Citation
